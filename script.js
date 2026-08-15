@@ -21,6 +21,12 @@ document.getElementById("increment").addEventListener("click", () => {
   save();
 });
 
+document.getElementById("increment10").addEventListener("click", () => {
+  count += 10;
+  render();
+  save();
+});
+
 document.getElementById("decrement").addEventListener("click", () => {
   count--;
   render();
